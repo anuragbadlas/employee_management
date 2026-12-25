@@ -1,107 +1,3 @@
-Employee Management System (EMS)
-
-A lightweight, procedural PHP and MySQL web application designed to manage employee records, departments, payroll overview, and employee status efficiently.
-
-The application features a clean Coffee-Brown / Warm-Cream Light Mode interface, secure authentication, and practical employee management workflows.
-
-Table of Contents
-
-Project Overview
-
-Features
-
-Project Structure
-
-Technologies Used
-
-Installation and Setup
-
-Usage
-
-Database Structure
-
-Screenshots
-
-Security Features
-
-Author
-
-Project Overview
-
-The Employee Management System helps administrators manage employee information through a centralized dashboard.
-
-It provides functionality for employee records, department management, salary tracking, employee status updates, and activity monitoring.
-
-The application uses PHP for backend processing and MySQL for database management.
-
-Features
-
-1. Admin Authentication and Security
-
-Secure administrator login using password_verify().
-
-Session-based authentication.
-
-Protected internal pages.
-
-PDO prepared statements to help prevent SQL injection.
-
-CSRF token protection for state-changing POST requests.
-
-XSS protection using htmlspecialchars().
-
-2. Dashboard
-
-Four dynamic KPI cards:
-
-Total Employees
-
-Total Departments
-
-Monthly Pay
-
-On Leave Today
-
-Department distribution doughnut chart.
-
-Monthly Active vs Inactive bar chart.
-
-Recent activity feed showing the latest five system actions.
-
-Employee search and filtering by name, email, department, and status.
-
-3. Employee Management
-
-View all employees in a four-column card layout.
-
-Add new employee records.
-
-Edit existing employee details.
-
-Delete employee records.
-
-Undo Edit functionality using PHP sessions.
-
-Undo Delete functionality using PHP sessions.
-
-Server-side validation for email, mobile number, and salary.
-
-4. Department Management
-
-View departments in a three-column card layout.
-
-Display department employee lists.
-
-Show employee counts for each department.
-
-5. Payroll and Employee Status
-
-Payroll overview and salary tracking.
-
-Active and Inactive employee status management.
-
-Quick employee status updates.
-
 # 🚀 Employee Management System
 
 The **Employee Management System** is a clean, lightweight, procedural PHP and MySQL web application designed to manage employee records, departments, payroll overview, and active/inactive status efficiently. Built with a warm **Coffee-Brown / Warm-Cream Light Mode** UI, it focuses on readability, security, and practical CRUD workflows.
@@ -178,56 +74,12 @@ employee_management/
 ├── employee_management.sql         # Employee & activity_logs schema + sample data
 ├── login.php                       # Admin login page
 └── logout.php                      # Session logout script
-
-Technologies Used
-
-Technology
-
-Purpose
-
-PHP
-
-Backend development and application logic
-
-MySQL
-
-Database management
-
-PDO
-
-Database connectivity and prepared statements
-
-HTML5
-
-Web page structure
-
-CSS3
-
-Styling and responsive layout
-
-JavaScript
-
-Client-side interactions
-
-Chart.js
-
-Dashboard charts
-
-XAMPP
-
-Local development environment
-
-phpMyAdmin
-
-Database administration
-
-
 ⚙️ Installation
 1️⃣ Clone the Repository
 Bash
-git clone [https://github.com/anuragbadlas/employee_management.git](https://github.com/anuragbadlas/employee_management.git)
+git clone (https://github.com/anuragbadlas/employee_management.git)](https://github.com/anuragbadlas/employee_management.git)
 cd employee_management
-2️⃣ Set Up the Database
+2️⃣ Set Up the Database ~~~Important
 Start Apache and MySQL in XAMPP.
 
 Open phpMyAdmin (http://localhost/phpmyadmin) and create a new MySQL database (e.g., employee_management).
@@ -256,7 +108,8 @@ Move or clone the employee_management folder into C:\xampp\htdocs\.
 Open your browser and navigate to:
 
 Plaintext
-http://localhost/employee_management/login.php
+http://localhost/employee_management/login.php 
+http://localhost/employee_management/index.php
 🛠️ Usage
 🔑 Login
 Use create_admin.php (if needed) to generate a hashed admin login, then sign in via login.php.
@@ -316,20 +169,27 @@ XAMPP (Apache & MySQL) on Windows 11
 
 📸 Screenshots
 🔹 Login Page
-Clean admin login form with session authentication.
+Clean admin login form with session authentication.<img width="1793" height="1029" alt="Screenshot 2026-12-25 124137" src="https://github.com/user-attachments/assets/dc66615d-3b7b-47e4-a4d1-b8cef4ae6a42" />
+
 
 🔹 Dashboard
-KPI summary cards, Monthly Active vs Inactive bar chart, Department Distribution doughnut chart, Live Activity Feed, and filterable employee table.
+KPI summary cards, Monthly Active vs Inactive bar chart, Department Distribution doughnut chart, Live Activity Feed, and filterable employee table.<img width="1914" height="980" alt="Screenshot 2026-12-25 124203" src="https://github.com/user-attachments/assets/4d6b17e8-ec4e-4ced-ad03-8b5ed6ca5b2a" />
+
 
 🔹 Employee Directory & CRUD
-4-column card grid for viewing, adding, editing (with Undo), and deleting (with Undo) employee records.
+4-column card grid for viewing, adding, editing (with Undo), and deleting (with Undo) employee records.<img width="1919" height="985" alt="Screenshot 2026-12-25 124227" src="https://github.com/user-attachments/assets/d46a3333-2e02-4781-8164-57c3475555eb" /><img width="1914" height="966" alt="Screenshot 2026-12-25 124247" src="https://github.com/user-attachments/assets/ffb85135-e589-4976-ab67-2a0920f0d236" /><img width="1919" height="987" alt="Screenshot 2026-12-25 124256" src="https://github.com/user-attachments/assets/867d89bf-811e-4628-9f06-3a366fb935a0" /><img width="1912" height="980" alt="Screenshot 2026-12-25 124317" src="https://github.com/user-attachments/assets/52a9d814-3560-4e83-be03-8955341edf27" />
+
+
+
+
 
 🔹 Departments & Status
-3-column square department cards and table-based Active / Inactive status toggles.
+3-column square department cards and table-based Active / Inactive status toggles.<img width="1919" height="987" alt="Screenshot 2026-12-25 124332" src="https://github.com/user-attachments/assets/afda5af2-6620-4e4d-bdf6-72c5f51505d9" />
+<img width="1919" height="976" alt="Screenshot 2026-12-25 124350" src="https://github.com/user-attachments/assets/1dc780a6-17ac-43f2-b915-249de105310d" />
+<img width="1919" height="993" alt="Screenshot 2026-12-25 124343" src="https://github.com/user-attachments/assets/16bb5fc0-e6e1-4d87-b601-a84a1c1f27bd" />
+
 
 👨‍💻 Author
-Developed by Anurag Badlas
+Developed by Anurag Badlas 
 
 GitHub: @anuragbadlas
-
-
