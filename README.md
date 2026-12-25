@@ -44,9 +44,9 @@ The **Employee Management System** is a clean, lightweight, procedural PHP and M
 
 ---
 
-##  Project Structure
+## 📂 Project Structure
 
-
+```text
 employee_management/
 ├── assets/
 │   └── css/
@@ -74,6 +74,7 @@ employee_management/
 ├── employee_management.sql         # Employee & activity_logs schema + sample data
 ├── login.php                       # Admin login page
 └── logout.php                      # Session logout script
+```
  Installation
 1️⃣ Clone the Repository
 Bash
