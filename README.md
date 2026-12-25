@@ -169,8 +169,7 @@ XAMPP (Apache & MySQL) on Windows 11
 
 📸 Screenshots
 🔹 Login Page
-Clean admin login form with session authentication.<img width="1793" height="1029" alt="Screenshot 2026-12-25 124137" src="https://github.com/user-attachments/assets/dc66615d-3b7b-47e4-a4d1-b8cef4ae6a42" />
-
+Clean admin login form with session authentication.![Screenshot 1](https://github.com/anuragbadlas/employee_management/blob/20688195c30698658ce9a1de6573c4aedc750658/image/Screenshot%202026-12-25%20124137.png?raw=true)
 
 🔹 Dashboard
 KPI summary cards, Monthly Active vs Inactive bar chart, Department Distribution doughnut chart, Live Activity Feed, and filterable employee table.<img width="1914" height="980" alt="Screenshot 2026-12-25 124203" src="https://github.com/user-attachments/assets/4d6b17e8-ec4e-4ced-ad03-8b5ed6ca5b2a" />
