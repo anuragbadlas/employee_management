@@ -80,6 +80,8 @@ employee_management/
 Bash
 git clone (https://github.com/anuragbadlas/employee_management.git)](https://github.com/anuragbadlas/employee_management.git)
 cd employee_management
+
+
 2️⃣ Set Up the Database ~~~Important
 Start Apache and MySQL in XAMPP.
 
