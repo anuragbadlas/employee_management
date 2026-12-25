@@ -185,7 +185,19 @@ KPI summary cards, Monthly Active vs Inactive bar chart, Department Distribution
 🔹 Departments & Status
 3-column square department cards and table-based Active / Inactive status toggles.<img width="1919" height="987" alt="Screenshot 2026-12-25 124332" src="https://github.com/user-attachments/assets/afda5af2-6620-4e4d-bdf6-72c5f51505d9" />
 <img width="1919" height="976" alt="Screenshot 2026-12-25 124350" src="https://github.com/user-attachments/assets/1dc780a6-17ac-43f2-b915-249de105310d" />
-<img width="1919" height="993" alt="Screenshot 2026-12-25 124343" src="https://github.com/user-attachments/assets/16bb5fc0-e6e1-4d87-b601-a84a1c1f27bd" />
+<img width="1919" height="993" alt="Screenshot 2026-12-25 124343" src="https://github.com/user-attachments/assets/16bb5fc0-e6e1-4d87-b601-a84a1c1f27bd" /> <h2>Screenshots</h2>
+
+<p align="center">
+  <img src="image/Screenshot%202026-12-25%20124137.png" width="48%" alt="Screenshot 1" />
+  <img src="image/Screenshot%202026-12-25%20124203.png" width="48%" alt="Screenshot 2" />
+  <img src="image/Screenshot%202026-12-25%20124227.png" width="48%" alt="Screenshot 3" />
+  <img src="image/Screenshot%202026-12-25%20124247.png" width="48%" alt="Screenshot 4" />
+  <img src="image/Screenshot%202026-12-25%20124256.png" width="48%" alt="Screenshot 5" />
+  <img src="image/Screenshot%202026-12-25%20124317.png" width="48%" alt="Screenshot 6" />
+  <img src="image/Screenshot%202026-12-25%20124332.png" width="48%" alt="Screenshot 7" />
+  <img src="image/Screenshot%202026-12-25%20124343.png" width="48%" alt="Screenshot 8" />
+  <img src="image/Screenshot%202026-12-25%20124350.png" width="48%" alt="Screenshot 9" />
+</p>
 
 
 👨‍💻 Author
