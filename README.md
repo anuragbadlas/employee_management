@@ -46,7 +46,7 @@ The **Employee Management System** is a clean, lightweight, procedural PHP and M
 
 ## 📂 Project Structure
 
-```text
+
 employee_management/
 ├── assets/
 │   └── css/
@@ -167,39 +167,40 @@ CSRF Protection & XSS Output Escaping
 
 XAMPP (Apache & MySQL) on Windows 11
 
-📸 Screenshots
-🔹 Login Page
-Clean admin login form with session authentication.![Screenshot 1](https://github.com/anuragbadlas/employee_management/blob/20688195c30698658ce9a1de6573c4aedc750658/image/Screenshot%202026-12-25%20124137.png?raw=true)
+## 📸 Screenshots
 
-🔹 Dashboard
-KPI summary cards, Monthly Active vs Inactive bar chart, Department Distribution doughnut chart, Live Activity Feed, and filterable employee table.<img width="1914" height="980" alt="Screenshot 2026-12-25 124203" src="https://github.com/user-attachments/assets/4d6b17e8-ec4e-4ced-ad03-8b5ed6ca5b2a" />
-
-
-🔹 Employee Directory & CRUD
-4-column card grid for viewing, adding, editing (with Undo), and deleting (with Undo) employee records.<img width="1919" height="985" alt="Screenshot 2026-12-25 124227" src="https://github.com/user-attachments/assets/d46a3333-2e02-4781-8164-57c3475555eb" /><img width="1914" height="966" alt="Screenshot 2026-12-25 124247" src="https://github.com/user-attachments/assets/ffb85135-e589-4976-ab67-2a0920f0d236" /><img width="1919" height="987" alt="Screenshot 2026-12-25 124256" src="https://github.com/user-attachments/assets/867d89bf-811e-4628-9f06-3a366fb935a0" /><img width="1912" height="980" alt="Screenshot 2026-12-25 124317" src="https://github.com/user-attachments/assets/52a9d814-3560-4e83-be03-8955341edf27" />
-
-
-
-
-
-🔹 Departments & Status
-3-column square department cards and table-based Active / Inactive status toggles.<img width="1919" height="987" alt="Screenshot 2026-12-25 124332" src="https://github.com/user-attachments/assets/afda5af2-6620-4e4d-bdf6-72c5f51505d9" />
-<img width="1919" height="976" alt="Screenshot 2026-12-25 124350" src="https://github.com/user-attachments/assets/1dc780a6-17ac-43f2-b915-249de105310d" />
-<img width="1919" height="993" alt="Screenshot 2026-12-25 124343" src="https://github.com/user-attachments/assets/16bb5fc0-e6e1-4d87-b601-a84a1c1f27bd" /> <h2>Screenshots</h2>
+### 🔹 Login Page
+Clean admin login form with session authentication.
 
 <p align="center">
-  <img src="image/Screenshot%202026-12-25%20124137.png" width="48%" alt="Screenshot 1" />
-  <img src="image/Screenshot%202026-12-25%20124203.png" width="48%" alt="Screenshot 2" />
-  <img src="image/Screenshot%202026-12-25%20124227.png" width="48%" alt="Screenshot 3" />
-  <img src="image/Screenshot%202026-12-25%20124247.png" width="48%" alt="Screenshot 4" />
-  <img src="image/Screenshot%202026-12-25%20124256.png" width="48%" alt="Screenshot 5" />
-  <img src="image/Screenshot%202026-12-25%20124317.png" width="48%" alt="Screenshot 6" />
-  <img src="image/Screenshot%202026-12-25%20124332.png" width="48%" alt="Screenshot 7" />
-  <img src="image/Screenshot%202026-12-25%20124343.png" width="48%" alt="Screenshot 8" />
-  <img src="image/Screenshot%202026-12-25%20124350.png" width="48%" alt="Screenshot 9" />
+  <img src="image/Screenshot%202026-12-25%20124137.png" width="90%" alt="Login Page" />
 </p>
 
+### 🔹 Dashboard
+KPI summary cards, Monthly Active vs Inactive bar chart, Department Distribution doughnut chart, Live Activity Feed, and filterable employee table.
 
+<p align="center">
+  <img src="image/Screenshot%202026-12-25%20124203.png" width="90%" alt="Dashboard" />
+</p>
+
+### 🔹 Employee Directory & CRUD
+4-column card grid for viewing, adding, editing (with Undo), and deleting (with Undo) employee records.
+
+<p align="center">
+  <img src="image/Screenshot%202026-12-25%20124227.png" width="48%" alt="Employee Directory 1" />
+  <img src="image/Screenshot%202026-12-25%20124247.png" width="48%" alt="Employee Directory 2" />
+  <img src="image/Screenshot%202026-12-25%20124256.png" width="48%" alt="Employee Directory 3" />
+  <img src="image/Screenshot%202026-12-25%20124317.png" width="48%" alt="Employee Directory 4" />
+</p>
+
+### 🔹 Departments & Status
+3-column square department cards and table-based Active / Inactive status toggles.
+
+<p align="center">
+  <img src="image/Screenshot%202026-12-25%20124332.png" width="48%" alt="Departments 1" />
+  <img src="image/Screenshot%202026-12-25%20124343.png" width="48%" alt="Departments 2" />
+  <img src="image/Screenshot%202026-12-25%20124350.png" width="48%" alt="Status Toggle" />
+</p>
 👨‍💻 Author
 Developed by Anurag Badlas 
 
